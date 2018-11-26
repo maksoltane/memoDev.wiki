@@ -2,3 +2,5 @@
 git branch -a
 ### To update the local list of remote branches:
 git remote update origin --prune
+Run + Skip test
+mvn spring-boot:run -Dmaven.test.skip=true
