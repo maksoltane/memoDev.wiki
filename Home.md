@@ -12,3 +12,4 @@ https://faire-ca-soi-meme.fr/domotique/2017/04/04/detournement-capteur-de-mouvem
 https://www.openquizzdb.org/
 
 https://github.com/Tylanos/chess/tree/projet_v1 
+https://lcsc.com/activity.html#/specialdeals
