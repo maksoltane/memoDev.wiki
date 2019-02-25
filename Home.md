@@ -26,3 +26,7 @@ spm=a2g0w.search0104.3.59.46245ba0Bbe0xU&transAbTest=ae803_5&ws_ab_test=searchwe
 gazon:
 https://www.gazoneo.fr/produit/semence-gazon-resistant-strong/
 https://www.forumgazon.fr/viewtopic.php?t=1360
+
+
+domotique:
+http://docs.opencloud.aqara.cn/en/guideline/product-discription/#air-conditioning-controller
