@@ -30,3 +30,6 @@ https://www.forumgazon.fr/viewtopic.php?t=1360
 
 domotique:
 http://docs.opencloud.aqara.cn/en/guideline/product-discription/#air-conditioning-controller
+
+CES2009:
+https://oref.grandest.fr/sites/default/files/documents/esratty_rapport_ces_2019.pdf
