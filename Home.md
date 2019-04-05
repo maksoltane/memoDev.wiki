@@ -28,6 +28,9 @@ https://www.gazoneo.fr/produit/semence-gazon-resistant-strong/
 https://www.forumgazon.fr/viewtopic.php?t=1360
 https://www.forumconstruire.com/construire/topic-111478.php
 
+Arrosage 
+ https://www.jeedom.com/forum/viewtopic.php?f=59&t=39457
+
 domotique:
 http://docs.opencloud.aqara.cn/en/guideline/product-discription/#air-conditioning-controller
 
